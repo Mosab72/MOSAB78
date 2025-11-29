@@ -1,0 +1,23 @@
+# النظام
+.DS_Store
+Thumbs.db
+
+# محررات النصوص
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# الملفات المؤقتة
+*.log
+*.tmp
+*.temp
+
+# النسخ الاحتياطية
+*.bak
+*.backup
+
+# ملفات النظام
+desktop.ini
+$RECYCLE.BIN/
